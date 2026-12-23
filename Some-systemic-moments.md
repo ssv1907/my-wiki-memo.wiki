@@ -23,9 +23,10 @@ echo -e '\nunset PROMPT_COMMAND\nPS0=""\nPS1="\\[\\e[1m\\]\\u@\\h:\\w\\$\\[\\e[0
 ```bash
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
 \. "$HOME/.nvm/nvm.sh"
+
 nvm install 26
-node -v
-npm -v
+
+node -v && npm -v
 
 ln -sf "$(command -v node)" /usr/local/bin/node
 ```

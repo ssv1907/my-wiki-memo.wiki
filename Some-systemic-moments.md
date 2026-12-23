@@ -19,7 +19,7 @@ echo -e '\nunset PROMPT_COMMAND\nPS0=""\nPS1="\\[\\e[1m\\]\\u@\\h:\\w\\$\\[\\e[0
 
 ---
 
-## Install NodeJS
+## Install NodeJS via NVM
 ```bash
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh | bash
 \. "$HOME/.nvm/nvm.sh"

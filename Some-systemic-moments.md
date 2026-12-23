@@ -1,0 +1,20 @@
+## Set history to 10000 items
+```bash
+sed -i 's/^HISTSIZE=.*/HISTSIZE=10000/' ~/.bashrc
+sed -i 's/^HISTFILESIZE=.*/HISTFILESIZE=10000/' ~/.bashrc
+grep -q 'HISTTIMEFORMAT' ~/.bashrc || printf 'export HISTTIMEFORMAT="%%F %%T "\nshopt -s histappend\nPROMPT_COMMAND="history -a; ${PROMPT_COMMAND}"\n' >> ~/.bashrc
+```
+
+### For immediate use without reconect
+```bash
+source ~/.bashrc  # for immediate use without reconect
+```
+
+---
+
+## Set system prompt for Ubuntu 26
+```bash
+echo -e '\nunset PROMPT_COMMAND\nPS0=""\nPS1="\\[\\e[1m\\]\\u@\\h:\\w\\$\\[\\e[0m\\] "' >> ~/.bashrc && source ~/.bashrc
+```
+
+---

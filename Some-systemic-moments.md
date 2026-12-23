@@ -7,7 +7,7 @@ grep -q 'HISTTIMEFORMAT' ~/.bashrc || printf 'export HISTTIMEFORMAT="%%F %%T "\n
 
 ### For immediate use without reconect
 ```bash
-source ~/.bashrc  # for immediate use without reconect
+source ~/.bashrc
 ```
 
 ---

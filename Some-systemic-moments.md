@@ -30,3 +30,10 @@ node -v && npm -v
 
 ln -sf "$(command -v node)" /usr/local/bin/node
 ```
+
+---
+
+## Vim clipboard
+```bash
+apt update && apt install -y vim vim-gtk3 wl-clipboard && echo "set clipboard=unnamedplus" >> ~/.vimrc
+```
